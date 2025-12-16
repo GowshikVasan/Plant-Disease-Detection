@@ -25,9 +25,9 @@ effectiveness of transfer learning.
 - NumPy, OpenCV, Matplotlib
 
 ## 🔹 Dataset
-Dataset is not included due to size constraints.
-New Plant Diseases Dataset (Kaggle)
-Refer to `data/README.md` for download instructions.
+- Dataset is not included due to size constraints.
+- New Plant Diseases Dataset (Kaggle)
+- Refer to `data/README.md` for download instructions.
 
 
 ## 🔹 Outcome
